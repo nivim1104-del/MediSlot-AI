@@ -92,11 +92,27 @@ The analysis used `value_counts`, `groupby`, `crosstab`, `describe` and `isnull`
 
 These are associations in this dataset, not proof of cause and effect.
 
-**Visualizations** are in the [`visualizations`](visualizations) folder:
+**Visualizations** 
 
-![Category Analysis](visualizations/Category%20Analysis.png)
-![Correlation Analysis](visualizations/Correlation%20Analysis.png)
-![Trend Analysis](visualizations/Trend%20Analysis.png)
+The following image filenames are visible in the project folder screenshot:
+
+### Category Analysis
+
+<img width="1042" height="308" alt="Category Analysis" src="https://github.com/user-attachments/assets/388dcc39-8244-4a86-96a0-1896e9693e53" />
+
+
+### Correlation Analysis
+
+<img width="820" height="637" alt="Correlation Analysi" src="https://github.com/user-attachments/assets/0095587d-14c4-48fe-a88a-78000251fca2" />
+
+### Trend Analysis
+
+<img width="1032" height="276" alt="Trend Analysis" src="https://github.com/user-attachments/assets/0019ff97-00e3-448a-8aac-b20ada0cf2eb" />
+
+
+### Distribution Analysis
+
+<img width="1037" height="372" alt="Distribution Analysis¶" src="https://github.com/user-attachments/assets/2eac32bc-6a99-41c3-99f2-61d1ac4abe25" />
 
 ## Machine Learning Model
 
