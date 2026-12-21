@@ -207,8 +207,8 @@ MediSlot-AI/
 **1. Get the project and create a virtual environment**
 
 ```powershell
-git clone <your-repository-url>
-cd <repository-folder>
+git clone https://github.com/nivim1104-del/MediSlot-AI
+cd MediSlot-AI
 python -m venv venv
 .\venv\Scripts\Activate.ps1
 python -m pip install -r requirements.txt
